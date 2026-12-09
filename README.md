@@ -1,6 +1,6 @@
 # Maxime Courbeyrette
 
-Élève ingénieur en informatique au **Cnam**, parcours [Intelligence artificielle et optimisation](https://www.cnam.fr/formation/electronique-informatique-telecommunication/informatique-systemes-dinformation-et-numerique/diplome-dingenieur-specialite-informatique-parcours-intelligence-artificielle-et-optimisation-3) (1ʳᵉ année), et développeur IA chez **ColisConsult**.
+Élève ingénieur en informatique au **Cnam**, parcours [Intelligence artificielle et optimisation](https://www.cnam.fr/formation/electronique-informatique-telecommunication/informatique-systemes-dinformation-et-numerique/diplome-dingenieur-specialite-informatique-parcours-intelligence-artificielle-et-optimisation-3) et développeur IA chez **ColisConsult**.
 
 Au travail, je construis des solutions d'IA à partir d'API de modèles et d'agents. À l'école et sur mon temps libre, j'apprends les maths et ce qui fait tourner les modèles, en réécrivant les choses à la main pour les comprendre.
 
