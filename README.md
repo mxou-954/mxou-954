@@ -8,7 +8,7 @@ Au travail, je construis des solutions d'IA à partir d'API de modèles et d'age
 
 ### Comprendre le moteur des IA
 
-- **[llama2.cpp]([https://github.com/mxou-954/llama.cpp-student-project])** : réécriture pas à pas, en C++, d'un moteur d'inférence Llama 2. Lecture des poids binaires, table d'embeddings, similarité entre tokens, softmax. En cours.
+- **[llama2.cpp](https://github.com/mxou-954/llama.cpp-student-project)** : réécriture pas à pas, en C++, d'un moteur d'inférence Llama 2. Lecture des poids binaires, table d'embeddings, similarité entre tokens, softmax. En cours.
 - **[Agriculture ML](https://github.com/mxou-954/Agriculture---Machine-Learning)** : réseau de neurones PyTorch qui prédit un score de durabilité agricole.
 - **[Titanic ML](https://github.com/mxou-954/Titanic---Machine-Learning)** : classification PyTorch sur le jeu de données Titanic.
 
